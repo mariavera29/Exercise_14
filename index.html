@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.css">
+    
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1 class="calculator-title">Age Calculator</h1>
+
+        <form id="age-form">
+            <label for="birth-date" class="input-label">Enter your birth date:</label>
+            
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    id="birth-date" 
+                    name="birth-date" 
+                    placeholder="DD/MM/YYYY"
+                    class="date-input" 
+                    required 
+                    value="21/11/2002"
+                >
+                <span class="calendar-icon">📅</span>
+            </div>
+
+            <button type="submit" class="calculate-button">Calculate</button>
+        </form>
+
+        <p id="result" class="result-text"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.4.4/build/global/luxon.min.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr@4.6.13/dist/flatpickr.min.js"></script>
+
+    <script src="script.js"></script> 
+</body>
+</html>

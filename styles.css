@@ -1,0 +1,85 @@
+/* ... (Contenido del styles.css proporcionado anteriormente) ... */
+/* -------------------- Estilos Base -------------------- */
+body {
+    font-family: sans-serif;
+    background-color: #f5f5f5; /* Fondo claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.calculator-title {
+    font-size: 2em;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+/* -------------------- Formulario e Input -------------------- */
+.input-label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-size: 0.95em;
+    color: #333;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.date-input {
+    width: 100%;
+    padding: 12px 15px;
+    padding-right: 40px; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.calendar-icon {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none; 
+    font-size: 1.2em;
+}
+
+/* -------------------- Botón y Resultado -------------------- */
+.calculate-button {
+    background-color: #555555; 
+    color: white;
+    padding: 15px 0;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-bottom: 30px;
+}
+
+.calculate-button:hover {
+    background-color: #444444;
+}
+
+.result-text {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    min-height: 20px; 
+}
